@@ -10,6 +10,7 @@
 
   den.default.nixos = { pkgs, ... }: {
     system.stateVersion = "26.05";
+    boot.kernelPackages = pkgs.linuxPackages_latest;
 
     time.timeZone = "Europe/Stockholm";
     console.keyMap = "sv-latin1";
@@ -36,9 +37,13 @@
     };
 
     boot.loader.grub = {
+      enable = true;
       efiSupport = true;
-      efiInstallAsRemovable = true;
+      device = "nodev";
+      configurationLimit = 5;
     };
+    boot.loader.efi.efiSysMountPoint = "/boot";
+    boot.loader.efi.canTouchEfiVariables = true;
 
     security.sudo.extraConfig = ''
       Defaults lecture = never
