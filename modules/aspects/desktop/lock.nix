@@ -4,11 +4,11 @@
       inputs.veila.nixosModules.default
     ];
 
-    programs.veila = {
-      enable = true;
-      service.enable = true;
-      idle.enable = false;
-    };
+    # programs.veila = {
+    #   enable = true;
+    #   service.enable = true;
+    #   idle.enable = false;
+    # };
 
     hjem.users.${user.userName}.files.".config/veila/config.toml".source = ../../../cfg/veila/config.toml;
   };
