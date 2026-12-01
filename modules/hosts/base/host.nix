@@ -42,8 +42,11 @@
       device = "nodev";
       configurationLimit = 5;
     };
-    boot.loader.efi.efiSysMountPoint = "/boot";
-    boot.loader.efi.canTouchEfiVariables = true;
+
+    boot.loader.efi = {
+      efiSysMountPoint = "/boot";
+      canTouchEfiVariables = true;
+    };
 
     security.sudo.extraConfig = ''
       Defaults lecture = never

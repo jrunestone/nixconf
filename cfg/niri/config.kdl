@@ -58,7 +58,7 @@ binds {
 	// apps
   Mod+T repeat=false { spawn "ghostty"; }
   Mod+W repeat=false { spawn "zen"; }
-  Mod+N repeat=false { spawn "niri-scratchpad" "target" "--spawn" "obsidian" "appid" "md.Obsidian"; }
+  Mod+N repeat=false { spawn "niri-scratchpad" "target" "--spawn" "obsidian" "appid" "md.obsidian.Obsidian"; }
   Mod+S repeat=false { spawn "niri-scratchpad" "target" "--spawn" "spotify" "appid" "Spotify"; }
   Mod+X repeat=false { close-window; }
 
@@ -73,7 +73,7 @@ binds {
 	// misc
 	Mod+Ctrl+B      repeat=false { spawn "ironbar" "bar" "default" "toggle-visible"; }
 	Mod+Ctrl+Delete repeat=false { spawn "shutdown" "now"; }
-	Mod+L           repeat=false { spawn "veila" "lock"; }
+	// Mod+L           repeat=false { spawn "veila" "lock"; }
 	Mod+Ctrl+L      repeat=false { spawn "systemctl" "--user" "stop" "swayidle"; }
 	Mod+Alt+L       repeat=false { spawn "systemctl" "--user" "start" "swayidle"; }
 	Mod+Space       repeat=false { spawn "rofi" "-show" "drun"; }
@@ -92,7 +92,7 @@ window-rule {
 
 window-rule {
 	match app-id="Spotify"
-	match app-id="md.Obsidian"
+	match app-id="md.obsidian.Obsidian"
 	open-on-workspace "stash"
 	open-floating true
 }
