@@ -73,7 +73,7 @@ binds {
 	// misc
 	Mod+Ctrl+B      repeat=false { spawn "ironbar" "bar" "default" "toggle-visible"; }
 	Mod+Ctrl+Delete repeat=false { spawn "shutdown" "now"; }
-	// Mod+L           repeat=false { spawn "veila" "lock"; }
+	Mod+L           repeat=false { spawn "veila" "lock"; }
 	Mod+Ctrl+L      repeat=false { spawn "systemctl" "--user" "stop" "swayidle"; }
 	Mod+Alt+L       repeat=false { spawn "systemctl" "--user" "start" "swayidle"; }
 	Mod+Space       repeat=false { spawn "rofi" "-show" "drun"; }

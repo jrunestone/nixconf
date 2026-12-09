@@ -10,8 +10,12 @@
     flake-file.url = "github:denful/flake-file";
     agenix.url = "github:ryantm/agenix";
     niri-scratchpad.url = "github:argosnothing/niri-scratchpad";
-    veila.url = "github:naurissteins/Veila";
     nix-vscode-extensions.url = "github:nix-community/nix-vscode-extensions";
+
+    veila = {
+      url = "github:naurissteins/Veila";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
 
     nixos-hardware = {
       url = "github:NixOS/nixos-hardware";

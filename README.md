@@ -15,6 +15,7 @@ Prerequisites for target machine:
 5. Clone the nixos conf repo to /etc/nixos/nixconf and rebuild and reboot
 
 ## Info
+* Inputs are configured in dendritic.nix - run `nix run .#write-flake` to re-generate flake.nix
 * All hosts read from hosts/base/{global.nix, host.nix}
 * All users read from hosts/base/user.nix
 * All hosts read from aspects/essential.nix
@@ -24,6 +25,3 @@ Prerequisites for target machine:
   * $ pair <id>
   * $ trust <id>
   * $ connect <id>
-
-# Todo
-* Perms on .ssh and .ssh/* no work?
